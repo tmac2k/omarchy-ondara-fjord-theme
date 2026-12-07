@@ -1,20 +1,20 @@
-# Ondara Nord for Omarchy
+# Ondara Fjord for Omarchy
 
-The **Nord** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Nord**
 (dark), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Nord](backgrounds/0-0_nord-06-cinematic-scifi.jpg)
+![Ondara Fjord](backgrounds/0-0_nord-06-cinematic-scifi.jpg)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-nord-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-fjord-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-nord
+omarchy theme set ondara-fjord
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
