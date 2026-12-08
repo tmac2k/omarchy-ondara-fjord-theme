@@ -3,7 +3,7 @@
 [Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Nord**
 (dark), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Fjord](backgrounds/0-0_nord-06-cinematic-scifi.jpg)
+![Ondara Fjord](backgrounds/0-0_fjord-06-cinematic-scifi.jpg)
 
 ## Install
 
@@ -20,11 +20,11 @@ omarchy theme set ondara-fjord
 **Super + Ctrl + Space** steps through its wallpapers, and
 `omarchy theme update` keeps it up to date.
 
-Want all 33 Ondara themes? See
+Want all 34 Ondara themes? See
 [ondara-omarchy](https://github.com/tmac2k/ondara-omarchy).
 
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.8.0,
 which credits the authors of the palettes it adapts.
